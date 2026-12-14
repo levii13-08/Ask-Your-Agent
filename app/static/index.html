@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ask Your CRM</title>
+  <link rel="stylesheet" href="/assets/style.css">
+  <script src="/assets/voice.js" defer></script>
+  <script src="/assets/app.js" defer></script>
+</head>
+<body>
+  <header class="masthead">
+    <div class="masthead-inner">
+      <div class="brand"><span class="brand-icon" aria-hidden="true"><i></i><i></i><i></i></span> Ask Your CRM</div>
+      <button class="button secondary" id="logout" type="button" hidden>Sign out</button>
+    </div>
+  </header>
+  <main>
+    <p id="session-status" class="status" role="status">Checking your session…</p>
+    <section class="card login" id="login-view" aria-labelledby="login-title" hidden>
+      <h1 id="login-title">Sign in</h1>
+      <p class="muted">Use your institute owner account.</p>
+      <form id="login-form">
+        <label for="username">Username</label>
+        <input id="username" name="username" autocomplete="username" maxlength="128" required>
+        <label for="password">Password</label>
+        <input id="password" name="password" type="password" autocomplete="current-password" maxlength="512" required>
+        <button class="button primary" id="login-submit" type="submit">Sign in</button>
+      </form>
+    </section>
+    <section id="workspace" aria-labelledby="institute-name" hidden>
+      <div class="workspace-heading">
+        <h1 id="institute-name"></h1>
+        <p class="report-date">Demo reporting date <time id="reporting-date"></time></p>
+      </div>
+      <section class="card composer" aria-labelledby="question-title">
+        <h2 id="question-title">Ask about your institute</h2>
+        <form id="question-form">
+          <label for="question" class="sr-only">Your question</label>
+          <textarea id="question" name="question" rows="2" maxlength="1000" required
+            placeholder="Type a question in English or Hinglish"></textarea>
+          <div class="form-actions">
+            <div class="voice-controls">
+              <label class="sr-only" for="dictation-language">Dictation language</label>
+              <select id="dictation-language">
+                <option value="en-IN">English (India)</option>
+                <option value="hi-IN">Hindi/Hinglish</option>
+              </select>
+              <button class="button secondary mic-button" id="dictation-toggle" type="button"
+                aria-pressed="false" aria-label="Start dictation" title="Start dictation" aria-describedby="dictation-status">
+                <svg class="mic-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                  stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <rect x="9" y="2" width="6" height="12" rx="3"></rect>
+                  <path d="M5 10v1a7 7 0 0 0 14 0v-1M12 18v4m-4 0h8"></path>
+                </svg>
+                <svg class="stop-icon" width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <rect x="5" y="5" width="14" height="14" rx="2"></rect>
+                </svg>
+              </button>
+            </div>
+            <button class="button primary" id="ask-submit" type="submit">Ask question</button>
+          </div>
+          <p class="status dictation-status" id="dictation-status" role="status"></p>
+        </form>
+        <div class="examples" aria-label="Example questions">
+          <button class="example" type="button" data-question="How much fee is pending this month?">Pending fees</button>
+          <button class="example" type="button" data-question="Which students missed more than 3 classes this week?">Missed classes</button>
+          <button class="example" type="button" lang="hi-Latn" data-question="Is mahine kitni fees baaki hai?">Fees kitni baaki hai?</button>
+        </div>
+      </section>
+      <p class="status" role="status" id="question-status"></p>
+      <section class="card result" id="result" aria-labelledby="result-title" hidden>
+        <h2 id="result-title">Answer</h2>
+        <p id="answer" class="answer"></p>
+        <p id="result-period" class="muted"></p>
+        <p id="result-rows" class="muted"></p>
+        <div class="table-wrap" id="result-table-wrap" role="region" aria-label="Supporting rows"
+          aria-describedby="result-rows" tabindex="0" hidden>
+          <table id="result-table">
+            <thead></thead>
+            <tbody></tbody>
+          </table>
+        </div>
+      </section>
+    </section>
+  </main>
+</body>
+</html>

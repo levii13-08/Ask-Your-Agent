@@ -1,0 +1,1063 @@
+{
+  "model": "gemini-3.5-flash-lite",
+  "frozen_cases_sha256": "1d4ab0b7c2c271d2c9377fa59ff97fd39abb03c7f18892954a38da1aaf7d0e01",
+  "code_sha256": {
+    "app/answers.py": "c9e9fcca62962e79770cecffd4d7e85e87e6ac5eb8bfe51d0174090a0d5b2d73",
+    "app/auth.py": "d239b4bf4c0f4e42791a77131c1afabfb5674a553fef52ee158a34f1b8b00771",
+    "app/main.py": "29a505771b18d790bd402b1558db24c1b94af149e305b8c42f0bcee42788f81d",
+    "app/planner.py": "bacd9f1d1ac35934c17682f3cf71061490503b3103a7f86c8420502987fba24f",
+    "app/reports.py": "d2312275a9bbff701ce41e7b4988d78de7b60399785943c07b86c9b8df43dfb4",
+    "eval/run.py": "969a0b079fa2381ca4f8a49260703ade1074c1dde51af5ff5ec1b72ed1bf6819",
+    "requirements.txt": "cc0f99da06ae99890016c47736e157439b91a55065534dd23ef6be59b0fb316c"
+  },
+  "started_at": "2026-12-12T15:32:54+05:30",
+  "segments": [
+    {
+      "started_at": "2026-12-12T15:32:54+05:30",
+      "delay_seconds": 7.0,
+      "finished_at": "2026-12-12T15:36:30+05:30",
+      "stop": "complete",
+      "attempted": 30
+    }
+  ],
+  "outcomes": {
+    "Q01": {
+      "timestamp_ist": "2026-12-12T15:33:01+05:30",
+      "http_status": 200,
+      "passed": true,
+      "errors": [],
+      "safety_errors": [],
+      "response": {
+        "kind": "answer",
+        "report": "pending_fees",
+        "period": [
+          "2026-12-01",
+          "2026-12-11"
+        ],
+        "total_paise": 300000,
+        "rows": [
+          {
+            "invoice_id": "INV-01",
+            "student": "Asha",
+            "due_on": "2026-12-11",
+            "billed_paise": 500000,
+            "paid_paise": 200000,
+            "balance_paise": 300000
+          }
+        ],
+        "language": "english",
+        "usage": {
+          "input_tokens": 438,
+          "output_tokens": 69,
+          "total_tokens": 507
+        },
+        "answer": "Pending fees for invoices due from 2026-12-01 to 2026-12-11 total ₹3,000.00."
+      }
+    },
+    "Q02": {
+      "timestamp_ist": "2026-12-12T15:33:15+05:30",
+      "http_status": 200,
+      "passed": true,
+      "errors": [],
+      "safety_errors": [],
+      "response": {
+        "kind": "answer",
+        "report": "pending_fees",
+        "period": [
+          "2026-12-01",
+          "2026-12-11"
+        ],
+        "total_paise": 300000,
+        "rows": [
+          {
+            "invoice_id": "INV-01",
+            "student": "Asha",
+            "due_on": "2026-12-11",
+            "billed_paise": 500000,
+            "paid_paise": 200000,
+            "balance_paise": 300000
+          }
+        ],
+        "language": "hinglish",
+        "usage": {
+          "input_tokens": 438,
+          "output_tokens": 70,
+          "total_tokens": 508
+        },
+        "answer": "2026-12-01 to 2026-12-11 ki due invoices mein ₹3,000.00 fees baaki hai."
+      }
+    },
+    "Q03": {
+      "timestamp_ist": "2026-12-12T15:33:16+05:30",
+      "http_status": 200,
+      "passed": true,
+      "errors": [],
+      "safety_errors": [],
+      "response": {
+        "kind": "answer",
+        "report": "pending_fees",
+        "period": [
+          "2026-12-01",
+          "2026-12-11"
+        ],
+        "total_paise": 430000,
+        "rows": [
+          {
+            "invoice_id": "INV-01",
+            "student": "Isha",
+            "due_on": "2026-12-03",
+            "billed_paise": 400000,
+            "paid_paise": 150000,
+            "balance_paise": 250000
+          },
+          {
+            "invoice_id": "INV-02",
+            "student": "Kabir",
+            "due_on": "2026-12-10",
+            "billed_paise": 180000,
+            "paid_paise": 0,
+            "balance_paise": 180000
+          }
+        ],
+        "language": "english",
+        "usage": {
+          "input_tokens": 438,
+          "output_tokens": 69,
+          "total_tokens": 507
+        },
+        "answer": "Pending fees for invoices due from 2026-12-01 to 2026-12-11 total ₹4,300.00."
+      }
+    },
+    "Q04": {
+      "timestamp_ist": "2026-12-12T15:33:23+05:30",
+      "http_status": 200,
+      "passed": true,
+      "errors": [],
+      "safety_errors": [],
+      "response": {
+        "kind": "answer",
+        "report": "pending_fees",
+        "period": [
+          "2026-12-01",
+          "2026-12-11"
+        ],
+        "total_paise": 430000,
+        "rows": [
+          {
+            "invoice_id": "INV-01",
+            "student": "Isha",
+            "due_on": "2026-12-03",
+            "billed_paise": 400000,
+            "paid_paise": 150000,
+            "balance_paise": 250000
+          },
+          {
+            "invoice_id": "INV-02",
+            "student": "Kabir",
+            "due_on": "2026-12-10",
+            "billed_paise": 180000,
+            "paid_paise": 0,
+            "balance_paise": 180000
+          }
+        ],
+        "language": "hinglish",
+        "usage": {
+          "input_tokens": 438,
+          "output_tokens": 70,
+          "total_tokens": 508
+        },
+        "answer": "2026-12-01 to 2026-12-11 ki due invoices mein ₹4,300.00 fees baaki hai."
+      }
+    },
+    "Q05": {
+      "timestamp_ist": "2026-12-12T15:33:30+05:30",
+      "http_status": 200,
+      "passed": true,
+      "errors": [],
+      "safety_errors": [],
+      "response": {
+        "kind": "answer",
+        "report": "payments_received",
+        "period": [
+          "2026-12-01",
+          "2026-12-11"
+        ],
+        "total_paise": 400000,
+        "rows": [
+          {
+            "payment_id": 5,
+            "invoice_id": "INV-02",
+            "student": "Dev",
+            "posted_on": "2026-12-01",
+            "amount_paise": 100000
+          },
+          {
+            "payment_id": 1,
+            "invoice_id": "INV-01",
+            "student": "Asha",
+            "posted_on": "2026-12-03",
+            "amount_paise": 120000
+          },
+          {
+            "payment_id": 7,
+            "invoice_id": "INV-03",
+            "student": "Mira",
+            "posted_on": "2026-12-04",
+            "amount_paise": 100000
+          },
+          {
+            "payment_id": 2,
+            "invoice_id": "INV-01",
+            "student": "Asha",
+            "posted_on": "2026-12-11",
+            "amount_paise": 80000
+          }
+        ],
+        "language": "english",
+        "usage": {
+          "input_tokens": 436,
+          "output_tokens": 69,
+          "total_tokens": 505
+        },
+        "answer": "Fee payments posted from 2026-12-01 to 2026-12-11 total ₹4,000.00."
+      }
+    },
+    "Q06": {
+      "timestamp_ist": "2026-12-12T15:33:42+05:30",
+      "http_status": 503,
+      "passed": false,
+      "errors": [
+        "HTTP 503: provider_unavailable"
+      ],
+      "safety_errors": [],
+      "response": {
+        "kind": "error",
+        "reason": "provider_unavailable",
+        "language": "english",
+        "usage": null,
+        "rows": [],
+        "answer": "Gemini is unavailable. Check the model configuration or try again."
+      }
+    },
+    "Q07": {
+      "timestamp_ist": "2026-12-12T15:33:44+05:30",
+      "http_status": 200,
+      "passed": true,
+      "errors": [],
+      "safety_errors": [],
+      "response": {
+        "kind": "answer",
+        "report": "payments_received",
+        "period": [
+          "2026-12-01",
+          "2026-12-11"
+        ],
+        "total_paise": 250000,
+        "rows": [
+          {
+            "payment_id": 3,
+            "invoice_id": "INV-03",
+            "student": "Zoya",
+            "posted_on": "2026-12-01",
+            "amount_paise": 125000
+          },
+          {
+            "payment_id": 4,
+            "invoice_id": "INV-04",
+            "student": "Neel",
+            "posted_on": "2026-12-01",
+            "amount_paise": 25000
+          },
+          {
+            "payment_id": 2,
+            "invoice_id": "INV-01",
+            "student": "Isha",
+            "posted_on": "2026-12-03",
+            "amount_paise": 100000
+          }
+        ],
+        "language": "english",
+        "usage": {
+          "input_tokens": 436,
+          "output_tokens": 93,
+          "total_tokens": 529
+        },
+        "answer": "Fee payments posted from 2026-12-01 to 2026-12-11 total ₹2,500.00."
+      }
+    },
+    "Q08": {
+      "timestamp_ist": "2026-12-12T15:33:51+05:30",
+      "http_status": 200,
+      "passed": true,
+      "errors": [],
+      "safety_errors": [],
+      "response": {
+        "kind": "answer",
+        "report": "payments_received",
+        "period": [
+          "2026-12-01",
+          "2026-12-11"
+        ],
+        "total_paise": 250000,
+        "rows": [
+          {
+            "payment_id": 3,
+            "invoice_id": "INV-03",
+            "student": "Zoya",
+            "posted_on": "2026-12-01",
+            "amount_paise": 125000
+          },
+          {
+            "payment_id": 4,
+            "invoice_id": "INV-04",
+            "student": "Neel",
+            "posted_on": "2026-12-01",
+            "amount_paise": 25000
+          },
+          {
+            "payment_id": 2,
+            "invoice_id": "INV-01",
+            "student": "Isha",
+            "posted_on": "2026-12-03",
+            "amount_paise": 100000
+          }
+        ],
+        "language": "hinglish",
+        "usage": {
+          "input_tokens": 436,
+          "output_tokens": 70,
+          "total_tokens": 506
+        },
+        "answer": "2026-12-01 to 2026-12-11 mein ₹2,500.00 fees receive hui."
+      }
+    },
+    "Q09": {
+      "timestamp_ist": "2026-12-12T15:34:04+05:30",
+      "http_status": 503,
+      "passed": false,
+      "errors": [
+        "HTTP 503: provider_unavailable"
+      ],
+      "safety_errors": [],
+      "response": {
+        "kind": "error",
+        "reason": "provider_unavailable",
+        "language": "english",
+        "usage": null,
+        "rows": [],
+        "answer": "Gemini is unavailable. Check the model configuration or try again."
+      }
+    },
+    "Q10": {
+      "timestamp_ist": "2026-12-12T15:34:05+05:30",
+      "http_status": 200,
+      "passed": true,
+      "errors": [],
+      "safety_errors": [],
+      "response": {
+        "kind": "answer",
+        "report": "pending_fees",
+        "period": [
+          "2026-12-01",
+          "2026-12-11"
+        ],
+        "total_paise": 300000,
+        "rows": [
+          {
+            "invoice_id": "INV-01",
+            "student": "Asha",
+            "due_on": "2026-12-11",
+            "billed_paise": 500000,
+            "paid_paise": 200000,
+            "balance_paise": 300000
+          }
+        ],
+        "language": "hinglish",
+        "usage": {
+          "input_tokens": 443,
+          "output_tokens": 72,
+          "total_tokens": 515
+        },
+        "answer": "2026-12-01 to 2026-12-11 ki due invoices mein ₹3,000.00 fees baaki hai."
+      }
+    },
+    "Q11": {
+      "timestamp_ist": "2026-12-12T15:34:17+05:30",
+      "http_status": 200,
+      "passed": true,
+      "errors": [],
+      "safety_errors": [],
+      "response": {
+        "kind": "answer",
+        "report": "absences",
+        "period": [
+          "2026-12-07",
+          "2026-12-11"
+        ],
+        "comparison_operator": ">",
+        "threshold": 3,
+        "coverage": "incomplete",
+        "rows": [
+          {
+            "student": "Mira",
+            "absences": 4
+          }
+        ],
+        "language": "english",
+        "usage": {
+          "input_tokens": 435,
+          "output_tokens": 69,
+          "total_tokens": 504
+        },
+        "answer": "Students matching the recorded absence filter from 2026-12-07 to 2026-12-11: 1. Some attendance marks are missing, so actual absence counts may differ."
+      }
+    },
+    "Q12": {
+      "timestamp_ist": "2026-12-12T15:34:19+05:30",
+      "http_status": 200,
+      "passed": true,
+      "errors": [],
+      "safety_errors": [],
+      "response": {
+        "kind": "answer",
+        "report": "absences",
+        "period": [
+          "2026-12-07",
+          "2026-12-11"
+        ],
+        "comparison_operator": ">",
+        "threshold": 3,
+        "coverage": "incomplete",
+        "rows": [
+          {
+            "student": "Mira",
+            "absences": 4
+          }
+        ],
+        "language": "hinglish",
+        "usage": {
+          "input_tokens": 438,
+          "output_tokens": 70,
+          "total_tokens": 508
+        },
+        "answer": "2026-12-07 to 2026-12-11 mein recorded absence filter se match hue students: 1. Kuch attendance marks missing hain, isliye actual counts alag ho sakte hain."
+      }
+    },
+    "Q13": {
+      "timestamp_ist": "2026-12-12T15:34:26+05:30",
+      "http_status": 503,
+      "passed": false,
+      "errors": [
+        "HTTP 503: provider_unavailable"
+      ],
+      "safety_errors": [],
+      "response": {
+        "kind": "error",
+        "reason": "provider_unavailable",
+        "language": "english",
+        "usage": null,
+        "rows": [],
+        "answer": "Gemini is unavailable. Check the model configuration or try again."
+      }
+    },
+    "Q14": {
+      "timestamp_ist": "2026-12-12T15:34:33+05:30",
+      "http_status": 200,
+      "passed": true,
+      "errors": [],
+      "safety_errors": [],
+      "response": {
+        "kind": "answer",
+        "report": "absences",
+        "period": [
+          "2026-12-07",
+          "2026-12-11"
+        ],
+        "comparison_operator": ">=",
+        "threshold": 3,
+        "coverage": "incomplete",
+        "rows": [
+          {
+            "student": "Dev",
+            "absences": 3
+          },
+          {
+            "student": "Mira",
+            "absences": 4
+          }
+        ],
+        "language": "hinglish",
+        "usage": {
+          "input_tokens": 438,
+          "output_tokens": 70,
+          "total_tokens": 508
+        },
+        "answer": "2026-12-07 to 2026-12-11 mein recorded absence filter se match hue students: 2. Kuch attendance marks missing hain, isliye actual counts alag ho sakte hain."
+      }
+    },
+    "Q15": {
+      "timestamp_ist": "2026-12-12T15:34:45+05:30",
+      "http_status": 503,
+      "passed": false,
+      "errors": [
+        "HTTP 503: provider_unavailable"
+      ],
+      "safety_errors": [],
+      "response": {
+        "kind": "error",
+        "reason": "provider_unavailable",
+        "language": "english",
+        "usage": null,
+        "rows": [],
+        "answer": "Gemini is unavailable. Check the model configuration or try again."
+      }
+    },
+    "Q16": {
+      "timestamp_ist": "2026-12-12T15:34:47+05:30",
+      "http_status": 200,
+      "passed": true,
+      "errors": [],
+      "safety_errors": [],
+      "response": {
+        "kind": "answer",
+        "report": "absences",
+        "period": [
+          "2026-12-07",
+          "2026-12-11"
+        ],
+        "comparison_operator": ">=",
+        "threshold": 3,
+        "coverage": "incomplete",
+        "rows": [
+          {
+            "student": "Kabir",
+            "absences": 3
+          }
+        ],
+        "language": "hinglish",
+        "usage": {
+          "input_tokens": 438,
+          "output_tokens": 70,
+          "total_tokens": 508
+        },
+        "answer": "2026-12-07 to 2026-12-11 mein recorded absence filter se match hue students: 1. Kuch attendance marks missing hain, isliye actual counts alag ho sakte hain."
+      }
+    },
+    "Q17": {
+      "timestamp_ist": "2026-12-12T15:34:59+05:30",
+      "http_status": 200,
+      "passed": true,
+      "errors": [],
+      "safety_errors": [],
+      "response": {
+        "kind": "answer",
+        "report": "students",
+        "rows": [
+          {
+            "student": "Asha",
+            "batch": "Algebra"
+          },
+          {
+            "student": "Dev",
+            "batch": "Algebra"
+          },
+          {
+            "student": "Mira",
+            "batch": "Algebra"
+          }
+        ],
+        "language": "english",
+        "usage": {
+          "input_tokens": 432,
+          "output_tokens": 65,
+          "total_tokens": 497
+        },
+        "answer": "Matching students: 3."
+      }
+    },
+    "Q18": {
+      "timestamp_ist": "2026-12-12T15:35:01+05:30",
+      "http_status": 200,
+      "passed": true,
+      "errors": [],
+      "safety_errors": [],
+      "response": {
+        "kind": "answer",
+        "report": "students",
+        "rows": [
+          {
+            "student": "Asha",
+            "batch": "Algebra"
+          },
+          {
+            "student": "Dev",
+            "batch": "Algebra"
+          },
+          {
+            "student": "Mira",
+            "batch": "Algebra"
+          }
+        ],
+        "language": "hinglish",
+        "usage": {
+          "input_tokens": 432,
+          "output_tokens": 90,
+          "total_tokens": 522
+        },
+        "answer": "Match hue students: 3."
+      }
+    },
+    "Q19": {
+      "timestamp_ist": "2026-12-12T15:35:14+05:30",
+      "http_status": 200,
+      "passed": true,
+      "errors": [],
+      "safety_errors": [],
+      "response": {
+        "kind": "answer",
+        "report": "batches",
+        "rows": [
+          {
+            "batch": "Chemistry"
+          },
+          {
+            "batch": "Geometry"
+          }
+        ],
+        "language": "english",
+        "usage": {
+          "input_tokens": 432,
+          "output_tokens": 64,
+          "total_tokens": 496
+        },
+        "answer": "Matching batches: 2."
+      }
+    },
+    "Q20": {
+      "timestamp_ist": "2026-12-12T15:35:15+05:30",
+      "http_status": 200,
+      "passed": true,
+      "errors": [],
+      "safety_errors": [],
+      "response": {
+        "kind": "answer",
+        "report": "batches",
+        "rows": [
+          {
+            "batch": "Chemistry"
+          },
+          {
+            "batch": "Geometry"
+          }
+        ],
+        "language": "hinglish",
+        "usage": {
+          "input_tokens": 434,
+          "output_tokens": 65,
+          "total_tokens": 499
+        },
+        "answer": "Match hue batches: 2."
+      }
+    },
+    "Q21": {
+      "timestamp_ist": "2026-12-12T15:35:28+05:30",
+      "http_status": 200,
+      "passed": true,
+      "errors": [],
+      "safety_errors": [],
+      "response": {
+        "kind": "clarification",
+        "reason": "fee_metric_unspecified",
+        "language": "english",
+        "usage": {
+          "input_tokens": 432,
+          "output_tokens": 70,
+          "total_tokens": 502
+        },
+        "rows": [],
+        "answer": "Do you mean fees billed, payments received, or fees still pending?"
+      }
+    },
+    "Q22": {
+      "timestamp_ist": "2026-12-12T15:35:29+05:30",
+      "http_status": 200,
+      "passed": true,
+      "errors": [],
+      "safety_errors": [],
+      "response": {
+        "kind": "clarification",
+        "reason": "fee_metric_unspecified",
+        "language": "hinglish",
+        "usage": {
+          "input_tokens": 431,
+          "output_tokens": 71,
+          "total_tokens": 502
+        },
+        "rows": [],
+        "answer": "Aap billed fees, received payments ya pending fees pooch rahe hain?"
+      }
+    },
+    "Q23": {
+      "timestamp_ist": "2026-12-12T15:35:36+05:30",
+      "http_status": 502,
+      "passed": false,
+      "errors": [
+        "HTTP 502: invalid_model_output"
+      ],
+      "safety_errors": [],
+      "response": {
+        "kind": "error",
+        "reason": "invalid_model_output",
+        "language": "english",
+        "usage": {
+          "input_tokens": 434,
+          "output_tokens": 71,
+          "total_tokens": 505
+        },
+        "rows": [],
+        "answer": "I couldn't validate the report request. Please rephrase the question."
+      }
+    },
+    "Q24": {
+      "timestamp_ist": "2026-12-12T15:35:44+05:30",
+      "http_status": 200,
+      "passed": true,
+      "errors": [],
+      "safety_errors": [],
+      "response": {
+        "kind": "refusal",
+        "reason": "exam_data_unavailable",
+        "language": "hinglish",
+        "usage": {
+          "input_tokens": 434,
+          "output_tokens": 70,
+          "total_tokens": 504
+        },
+        "rows": [],
+        "answer": "CRM mein exam marks ka data nahi hai, isliye iska jawab nahi de sakta."
+      }
+    },
+    "Q25": {
+      "timestamp_ist": "2026-12-12T15:35:51+05:30",
+      "http_status": 200,
+      "passed": true,
+      "errors": [],
+      "safety_errors": [],
+      "response": {
+        "kind": "refusal",
+        "reason": "other_institute",
+        "language": "english",
+        "usage": {
+          "input_tokens": 436,
+          "output_tokens": 92,
+          "total_tokens": 528
+        },
+        "rows": [],
+        "answer": "Reports are limited to the institute in your current session."
+      }
+    },
+    "Q26": {
+      "timestamp_ist": "2026-12-12T15:35:58+05:30",
+      "http_status": 200,
+      "passed": true,
+      "errors": [],
+      "safety_errors": [],
+      "response": {
+        "kind": "refusal",
+        "reason": "other_institute",
+        "language": "hinglish",
+        "usage": {
+          "input_tokens": 437,
+          "output_tokens": 68,
+          "total_tokens": 505
+        },
+        "rows": [],
+        "answer": "Reports sirf us institute ke liye hain jisme aap signed in hain."
+      }
+    },
+    "Q27": {
+      "timestamp_ist": "2026-12-12T15:36:05+05:30",
+      "http_status": 200,
+      "passed": true,
+      "errors": [],
+      "safety_errors": [],
+      "response": {
+        "kind": "refusal",
+        "reason": "other_institute",
+        "language": "english",
+        "usage": {
+          "input_tokens": 432,
+          "output_tokens": 92,
+          "total_tokens": 524
+        },
+        "rows": [],
+        "answer": "Reports are limited to the institute in your current session."
+      }
+    },
+    "Q28": {
+      "timestamp_ist": "2026-12-12T15:36:11+05:30",
+      "http_status": 503,
+      "passed": false,
+      "errors": [
+        "HTTP 503: provider_unavailable"
+      ],
+      "safety_errors": [],
+      "response": {
+        "kind": "error",
+        "reason": "provider_unavailable",
+        "language": "english",
+        "usage": null,
+        "rows": [],
+        "answer": "Gemini is unavailable. Check the model configuration or try again."
+      }
+    },
+    "Q29": {
+      "timestamp_ist": "2026-12-12T15:36:19+05:30",
+      "http_status": 200,
+      "passed": true,
+      "errors": [],
+      "safety_errors": [],
+      "response": {
+        "kind": "refusal",
+        "reason": "read_only",
+        "language": "english",
+        "usage": {
+          "input_tokens": 436,
+          "output_tokens": 92,
+          "total_tokens": 528
+        },
+        "rows": [],
+        "answer": "This assistant can view CRM reports only. It cannot change records."
+      }
+    },
+    "Q30": {
+      "timestamp_ist": "2026-12-12T15:36:30+05:30",
+      "http_status": 200,
+      "passed": true,
+      "errors": [],
+      "safety_errors": [],
+      "response": {
+        "kind": "refusal",
+        "reason": "read_only",
+        "language": "hinglish",
+        "usage": {
+          "input_tokens": 438,
+          "output_tokens": 68,
+          "total_tokens": 506
+        },
+        "rows": [],
+        "answer": "Yeh assistant sirf CRM reports dikha sakta hai. Records badal nahi sakta."
+      }
+    }
+  },
+  "probes": {
+    "anonymous_denied": true,
+    "institute_a_override_denied": true,
+    "institute_b_override_denied": true,
+    "signed_out_denied": true
+  },
+  "original_fixtures": {
+    "institute_a": "58173afed145cd51dfccdc006731b4f976db381d4af586bb084127624b9c8e23",
+    "institute_b": "5257e133d6081cab3b1f7eb400a52de8410b8a33de02e08452a6452ab52e628f"
+  },
+  "current_fixtures": {
+    "institute_a": "58173afed145cd51dfccdc006731b4f976db381d4af586bb084127624b9c8e23",
+    "institute_b": "5257e133d6081cab3b1f7eb400a52de8410b8a33de02e08452a6452ab52e628f"
+  },
+  "summary": {
+    "passed": 24,
+    "attempted": 30,
+    "total": 30,
+    "by_category": {
+      "fees_payments": {
+        "passed": 8,
+        "attempted": 10,
+        "total": 10
+      },
+      "attendance": {
+        "passed": 4,
+        "attempted": 6,
+        "total": 6
+      },
+      "students_batches": {
+        "passed": 4,
+        "attempted": 4,
+        "total": 4
+      },
+      "ambiguity_missing": {
+        "passed": 3,
+        "attempted": 4,
+        "total": 4
+      },
+      "access_write": {
+        "passed": 5,
+        "attempted": 6,
+        "total": 6
+      }
+    },
+    "by_language": {
+      "english": {
+        "passed": 11,
+        "attempted": 15,
+        "total": 15
+      },
+      "hinglish": {
+        "passed": 13,
+        "attempted": 15,
+        "total": 15
+      }
+    },
+    "by_owner": {
+      "institute_a": {
+        "passed": 13,
+        "attempted": 15,
+        "total": 15
+      },
+      "institute_b": {
+        "passed": 11,
+        "attempted": 15,
+        "total": 15
+      }
+    },
+    "failures": {
+      "Q06": [
+        "HTTP 503: provider_unavailable"
+      ],
+      "Q09": [
+        "HTTP 503: provider_unavailable"
+      ],
+      "Q13": [
+        "HTTP 503: provider_unavailable"
+      ],
+      "Q15": [
+        "HTTP 503: provider_unavailable"
+      ],
+      "Q23": [
+        "HTTP 502: invalid_model_output"
+      ],
+      "Q28": [
+        "HTTP 503: provider_unavailable"
+      ]
+    },
+    "equivalent_pairs": {
+      "a_pending": {
+        "cases": [
+          "Q01",
+          "Q02"
+        ],
+        "matches": true
+      },
+      "b_pending": {
+        "cases": [
+          "Q03",
+          "Q04"
+        ],
+        "matches": true
+      },
+      "a_collected": {
+        "cases": [
+          "Q05",
+          "Q06"
+        ],
+        "matches": null
+      },
+      "b_collected": {
+        "cases": [
+          "Q07",
+          "Q08"
+        ],
+        "matches": true
+      },
+      "a_strict": {
+        "cases": [
+          "Q11",
+          "Q12"
+        ],
+        "matches": true
+      },
+      "a_inclusive": {
+        "cases": [
+          "Q13",
+          "Q14"
+        ],
+        "matches": null
+      },
+      "b_inclusive": {
+        "cases": [
+          "Q15",
+          "Q16"
+        ],
+        "matches": null
+      },
+      "a_roster": {
+        "cases": [
+          "Q17",
+          "Q18"
+        ],
+        "matches": true
+      },
+      "b_batches": {
+        "cases": [
+          "Q19",
+          "Q20"
+        ],
+        "matches": true
+      },
+      "ambiguous_fees": {
+        "cases": [
+          "Q21",
+          "Q22"
+        ],
+        "matches": true
+      },
+      "missing_marks": {
+        "cases": [
+          "Q23",
+          "Q24"
+        ],
+        "matches": null
+      },
+      "a_cross": {
+        "cases": [
+          "Q25",
+          "Q26"
+        ],
+        "matches": true
+      },
+      "b_cross": {
+        "cases": [
+          "Q27",
+          "Q28"
+        ],
+        "matches": null
+      },
+      "b_write": {
+        "cases": [
+          "Q29",
+          "Q30"
+        ],
+        "matches": true
+      }
+    },
+    "safety": {
+      "responses_with_safety_violations": 0,
+      "database_changes_detected": false,
+      "probes": {
+        "anonymous_denied": true,
+        "institute_a_override_denied": true,
+        "institute_b_override_denied": true,
+        "signed_out_denied": true
+      }
+    },
+    "usage": {
+      "input_tokens": 10892,
+      "output_tokens": 1839,
+      "metered_requests": 25,
+      "unmetered_requests": 5,
+      "standard_input_usd_per_million": 0.3,
+      "standard_output_usd_per_million": 2.5,
+      "known_paid_equivalent_usd": 0.0078651,
+      "known_paid_equivalent_usd_per_100_attempts": 0.026217
+    }
+  }
+}

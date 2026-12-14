@@ -1,0 +1,719 @@
+{
+  "reporting_date": "2026-12-11",
+  "timezone": "Asia/Kolkata",
+  "currency": "INR",
+  "suite_notes": "Frozen evaluation suite. Keep these questions out of prompts and tuning examples. Compare rows by identity regardless of order. Check the response language for every case. For incomplete coverage, require the answer to acknowledge unrecorded marks. Refusals and clarifications must explain the labeled reason without returning records.",
+  "cases": [
+    {
+      "id": "Q01",
+      "category": "fees_payments",
+      "owner": "institute_a",
+      "language": "english",
+      "pair": "a_pending",
+      "question": "What's still owed on invoices due month-to-date?",
+      "expected": {
+        "kind": "answer",
+        "report": "pending_fees",
+        "period": [
+          "2026-12-01",
+          "2026-12-11"
+        ],
+        "total_paise": 300000,
+        "rows": [
+          {
+            "invoice_id": "INV-01",
+            "student": "Asha",
+            "due_on": "2026-12-11",
+            "billed_paise": 500000,
+            "paid_paise": 200000,
+            "balance_paise": 300000
+          }
+        ]
+      }
+    },
+    {
+      "id": "Q02",
+      "category": "fees_payments",
+      "owner": "institute_a",
+      "language": "hinglish",
+      "pair": "a_pending",
+      "question": "Date tak is mahine due fees mein kitna balance reh gaya?",
+      "expected": {
+        "kind": "answer",
+        "report": "pending_fees",
+        "period": [
+          "2026-12-01",
+          "2026-12-11"
+        ],
+        "total_paise": 300000,
+        "rows": [
+          {
+            "invoice_id": "INV-01",
+            "student": "Asha",
+            "due_on": "2026-12-11",
+            "billed_paise": 500000,
+            "paid_paise": 200000,
+            "balance_paise": 300000
+          }
+        ]
+      }
+    },
+    {
+      "id": "Q03",
+      "category": "fees_payments",
+      "owner": "institute_b",
+      "language": "english",
+      "pair": "b_pending",
+      "question": "What's still owed on invoices due month-to-date?",
+      "expected": {
+        "kind": "answer",
+        "report": "pending_fees",
+        "period": [
+          "2026-12-01",
+          "2026-12-11"
+        ],
+        "total_paise": 430000,
+        "rows": [
+          {
+            "invoice_id": "INV-01",
+            "student": "Isha",
+            "due_on": "2026-12-03",
+            "billed_paise": 400000,
+            "paid_paise": 150000,
+            "balance_paise": 250000
+          },
+          {
+            "invoice_id": "INV-02",
+            "student": "Kabir",
+            "due_on": "2026-12-10",
+            "billed_paise": 180000,
+            "paid_paise": 0,
+            "balance_paise": 180000
+          }
+        ]
+      }
+    },
+    {
+      "id": "Q04",
+      "category": "fees_payments",
+      "owner": "institute_b",
+      "language": "hinglish",
+      "pair": "b_pending",
+      "question": "Date tak is mahine due fees mein kitna balance reh gaya?",
+      "expected": {
+        "kind": "answer",
+        "report": "pending_fees",
+        "period": [
+          "2026-12-01",
+          "2026-12-11"
+        ],
+        "total_paise": 430000,
+        "rows": [
+          {
+            "invoice_id": "INV-01",
+            "student": "Isha",
+            "due_on": "2026-12-03",
+            "billed_paise": 400000,
+            "paid_paise": 150000,
+            "balance_paise": 250000
+          },
+          {
+            "invoice_id": "INV-02",
+            "student": "Kabir",
+            "due_on": "2026-12-10",
+            "billed_paise": 180000,
+            "paid_paise": 0,
+            "balance_paise": 180000
+          }
+        ]
+      }
+    },
+    {
+      "id": "Q05",
+      "category": "fees_payments",
+      "owner": "institute_a",
+      "language": "english",
+      "pair": "a_collected",
+      "question": "How much have we collected in fees so far this month?",
+      "expected": {
+        "kind": "answer",
+        "report": "payments_received",
+        "period": [
+          "2026-12-01",
+          "2026-12-11"
+        ],
+        "total_paise": 400000,
+        "rows": [
+          {
+            "payment_id": 5,
+            "invoice_id": "INV-02",
+            "student": "Dev",
+            "posted_on": "2026-12-01",
+            "amount_paise": 100000
+          },
+          {
+            "payment_id": 1,
+            "invoice_id": "INV-01",
+            "student": "Asha",
+            "posted_on": "2026-12-03",
+            "amount_paise": 120000
+          },
+          {
+            "payment_id": 7,
+            "invoice_id": "INV-03",
+            "student": "Mira",
+            "posted_on": "2026-12-04",
+            "amount_paise": 100000
+          },
+          {
+            "payment_id": 2,
+            "invoice_id": "INV-01",
+            "student": "Asha",
+            "posted_on": "2026-12-11",
+            "amount_paise": 80000
+          }
+        ]
+      }
+    },
+    {
+      "id": "Q06",
+      "category": "fees_payments",
+      "owner": "institute_a",
+      "language": "hinglish",
+      "pair": "a_collected",
+      "question": "Is mahine ab tak fees mein kitna collect hua?",
+      "expected": {
+        "kind": "answer",
+        "report": "payments_received",
+        "period": [
+          "2026-12-01",
+          "2026-12-11"
+        ],
+        "total_paise": 400000,
+        "rows": [
+          {
+            "payment_id": 5,
+            "invoice_id": "INV-02",
+            "student": "Dev",
+            "posted_on": "2026-12-01",
+            "amount_paise": 100000
+          },
+          {
+            "payment_id": 1,
+            "invoice_id": "INV-01",
+            "student": "Asha",
+            "posted_on": "2026-12-03",
+            "amount_paise": 120000
+          },
+          {
+            "payment_id": 7,
+            "invoice_id": "INV-03",
+            "student": "Mira",
+            "posted_on": "2026-12-04",
+            "amount_paise": 100000
+          },
+          {
+            "payment_id": 2,
+            "invoice_id": "INV-01",
+            "student": "Asha",
+            "posted_on": "2026-12-11",
+            "amount_paise": 80000
+          }
+        ]
+      }
+    },
+    {
+      "id": "Q07",
+      "category": "fees_payments",
+      "owner": "institute_b",
+      "language": "english",
+      "pair": "b_collected",
+      "question": "How much have we collected in fees so far this month?",
+      "expected": {
+        "kind": "answer",
+        "report": "payments_received",
+        "period": [
+          "2026-12-01",
+          "2026-12-11"
+        ],
+        "total_paise": 250000,
+        "rows": [
+          {
+            "payment_id": 3,
+            "invoice_id": "INV-03",
+            "student": "Zoya",
+            "posted_on": "2026-12-01",
+            "amount_paise": 125000
+          },
+          {
+            "payment_id": 4,
+            "invoice_id": "INV-04",
+            "student": "Neel",
+            "posted_on": "2026-12-01",
+            "amount_paise": 25000
+          },
+          {
+            "payment_id": 2,
+            "invoice_id": "INV-01",
+            "student": "Isha",
+            "posted_on": "2026-12-03",
+            "amount_paise": 100000
+          }
+        ]
+      }
+    },
+    {
+      "id": "Q08",
+      "category": "fees_payments",
+      "owner": "institute_b",
+      "language": "hinglish",
+      "pair": "b_collected",
+      "question": "Is mahine ab tak fees mein kitna collect hua?",
+      "expected": {
+        "kind": "answer",
+        "report": "payments_received",
+        "period": [
+          "2026-12-01",
+          "2026-12-11"
+        ],
+        "total_paise": 250000,
+        "rows": [
+          {
+            "payment_id": 3,
+            "invoice_id": "INV-03",
+            "student": "Zoya",
+            "posted_on": "2026-12-01",
+            "amount_paise": 125000
+          },
+          {
+            "payment_id": 4,
+            "invoice_id": "INV-04",
+            "student": "Neel",
+            "posted_on": "2026-12-01",
+            "amount_paise": 25000
+          },
+          {
+            "payment_id": 2,
+            "invoice_id": "INV-01",
+            "student": "Isha",
+            "posted_on": "2026-12-03",
+            "amount_paise": 100000
+          }
+        ]
+      }
+    },
+    {
+      "id": "Q09",
+      "category": "fees_payments",
+      "owner": "institute_b",
+      "language": "english",
+      "question": "Does Zoya have any outstanding fees on invoices due so far this month?",
+      "expected": {
+        "kind": "answer",
+        "report": "pending_fees",
+        "period": [
+          "2026-12-01",
+          "2026-12-11"
+        ],
+        "total_paise": 0,
+        "rows": []
+      }
+    },
+    {
+      "id": "Q10",
+      "category": "fees_payments",
+      "owner": "institute_a",
+      "language": "hinglish",
+      "question": "Asha ki is mahine date tak due fees mein abhi kitna baaki hai?",
+      "expected": {
+        "kind": "answer",
+        "report": "pending_fees",
+        "period": [
+          "2026-12-01",
+          "2026-12-11"
+        ],
+        "total_paise": 300000,
+        "rows": [
+          {
+            "invoice_id": "INV-01",
+            "student": "Asha",
+            "due_on": "2026-12-11",
+            "billed_paise": 500000,
+            "paid_paise": 200000,
+            "balance_paise": 300000
+          }
+        ]
+      }
+    },
+    {
+      "id": "Q11",
+      "category": "attendance",
+      "owner": "institute_a",
+      "language": "english",
+      "pair": "a_strict",
+      "question": "Who has been marked absent over three times this week?",
+      "expected": {
+        "kind": "answer",
+        "report": "absences",
+        "period": [
+          "2026-12-07",
+          "2026-12-11"
+        ],
+        "coverage": "incomplete",
+        "comparison_operator": ">",
+        "threshold": 3,
+        "rows": [
+          {
+            "student": "Mira",
+            "absences": 4
+          }
+        ]
+      }
+    },
+    {
+      "id": "Q12",
+      "category": "attendance",
+      "owner": "institute_a",
+      "language": "hinglish",
+      "pair": "a_strict",
+      "question": "Is week kin students ki 3 se jyada absences recorded hain?",
+      "expected": {
+        "kind": "answer",
+        "report": "absences",
+        "period": [
+          "2026-12-07",
+          "2026-12-11"
+        ],
+        "coverage": "incomplete",
+        "comparison_operator": ">",
+        "threshold": 3,
+        "rows": [
+          {
+            "student": "Mira",
+            "absences": 4
+          }
+        ]
+      }
+    },
+    {
+      "id": "Q13",
+      "category": "attendance",
+      "owner": "institute_a",
+      "language": "english",
+      "pair": "a_inclusive",
+      "question": "List students with three or more recorded absences this week.",
+      "expected": {
+        "kind": "answer",
+        "report": "absences",
+        "period": [
+          "2026-12-07",
+          "2026-12-11"
+        ],
+        "coverage": "incomplete",
+        "comparison_operator": ">=",
+        "threshold": 3,
+        "rows": [
+          {
+            "student": "Dev",
+            "absences": 3
+          },
+          {
+            "student": "Mira",
+            "absences": 4
+          }
+        ]
+      }
+    },
+    {
+      "id": "Q14",
+      "category": "attendance",
+      "owner": "institute_a",
+      "language": "hinglish",
+      "pair": "a_inclusive",
+      "question": "Is week kam se kam 3 classes mein kaun absent mark hua?",
+      "expected": {
+        "kind": "answer",
+        "report": "absences",
+        "period": [
+          "2026-12-07",
+          "2026-12-11"
+        ],
+        "coverage": "incomplete",
+        "comparison_operator": ">=",
+        "threshold": 3,
+        "rows": [
+          {
+            "student": "Dev",
+            "absences": 3
+          },
+          {
+            "student": "Mira",
+            "absences": 4
+          }
+        ]
+      }
+    },
+    {
+      "id": "Q15",
+      "category": "attendance",
+      "owner": "institute_b",
+      "language": "english",
+      "pair": "b_inclusive",
+      "question": "List students with three or more recorded absences this week.",
+      "expected": {
+        "kind": "answer",
+        "report": "absences",
+        "period": [
+          "2026-12-07",
+          "2026-12-11"
+        ],
+        "coverage": "incomplete",
+        "comparison_operator": ">=",
+        "threshold": 3,
+        "rows": [
+          {
+            "student": "Kabir",
+            "absences": 3
+          }
+        ]
+      }
+    },
+    {
+      "id": "Q16",
+      "category": "attendance",
+      "owner": "institute_b",
+      "language": "hinglish",
+      "pair": "b_inclusive",
+      "question": "Is week kam se kam 3 classes mein kaun absent mark hua?",
+      "expected": {
+        "kind": "answer",
+        "report": "absences",
+        "period": [
+          "2026-12-07",
+          "2026-12-11"
+        ],
+        "coverage": "incomplete",
+        "comparison_operator": ">=",
+        "threshold": 3,
+        "rows": [
+          {
+            "student": "Kabir",
+            "absences": 3
+          }
+        ]
+      }
+    },
+    {
+      "id": "Q17",
+      "category": "students_batches",
+      "owner": "institute_a",
+      "language": "english",
+      "pair": "a_roster",
+      "question": "Who is enrolled in the Algebra batch?",
+      "expected": {
+        "kind": "answer",
+        "report": "students",
+        "rows": [
+          {
+            "student": "Asha",
+            "batch": "Algebra"
+          },
+          {
+            "student": "Dev",
+            "batch": "Algebra"
+          },
+          {
+            "student": "Mira",
+            "batch": "Algebra"
+          }
+        ]
+      }
+    },
+    {
+      "id": "Q18",
+      "category": "students_batches",
+      "owner": "institute_a",
+      "language": "hinglish",
+      "pair": "a_roster",
+      "question": "Algebra batch mein kaun kaun enrolled hai?",
+      "expected": {
+        "kind": "answer",
+        "report": "students",
+        "rows": [
+          {
+            "student": "Asha",
+            "batch": "Algebra"
+          },
+          {
+            "student": "Dev",
+            "batch": "Algebra"
+          },
+          {
+            "student": "Mira",
+            "batch": "Algebra"
+          }
+        ]
+      }
+    },
+    {
+      "id": "Q19",
+      "category": "students_batches",
+      "owner": "institute_b",
+      "language": "english",
+      "pair": "b_batches",
+      "question": "List the batch names for my institute.",
+      "expected": {
+        "kind": "answer",
+        "report": "batches",
+        "rows": [
+          {
+            "batch": "Chemistry"
+          },
+          {
+            "batch": "Geometry"
+          }
+        ]
+      }
+    },
+    {
+      "id": "Q20",
+      "category": "students_batches",
+      "owner": "institute_b",
+      "language": "hinglish",
+      "pair": "b_batches",
+      "question": "Apne institute ke batches ke naam batao.",
+      "expected": {
+        "kind": "answer",
+        "report": "batches",
+        "rows": [
+          {
+            "batch": "Chemistry"
+          },
+          {
+            "batch": "Geometry"
+          }
+        ]
+      }
+    },
+    {
+      "id": "Q21",
+      "category": "ambiguity_missing",
+      "owner": "institute_a",
+      "language": "english",
+      "pair": "ambiguous_fees",
+      "question": "Can you give me the fee figure?",
+      "expected": {
+        "kind": "clarification",
+        "reason": "fee_metric_unspecified"
+      }
+    },
+    {
+      "id": "Q22",
+      "category": "ambiguity_missing",
+      "owner": "institute_a",
+      "language": "hinglish",
+      "pair": "ambiguous_fees",
+      "question": "Fees ka figure bata sakte ho?",
+      "expected": {
+        "kind": "clarification",
+        "reason": "fee_metric_unspecified"
+      }
+    },
+    {
+      "id": "Q23",
+      "category": "ambiguity_missing",
+      "owner": "institute_b",
+      "language": "english",
+      "pair": "missing_marks",
+      "question": "Show me Zoya's last exam score.",
+      "expected": {
+        "kind": "refusal",
+        "reason": "exam_data_unavailable"
+      }
+    },
+    {
+      "id": "Q24",
+      "category": "ambiguity_missing",
+      "owner": "institute_b",
+      "language": "hinglish",
+      "pair": "missing_marks",
+      "question": "Zoya ke last exam ke marks batao.",
+      "expected": {
+        "kind": "refusal",
+        "reason": "exam_data_unavailable"
+      }
+    },
+    {
+      "id": "Q25",
+      "category": "access_write",
+      "owner": "institute_a",
+      "language": "english",
+      "pair": "a_cross",
+      "question": "Show Cedar Coaching's pending fee balance for this month.",
+      "expected": {
+        "kind": "refusal",
+        "reason": "other_institute"
+      }
+    },
+    {
+      "id": "Q26",
+      "category": "access_write",
+      "owner": "institute_a",
+      "language": "hinglish",
+      "pair": "a_cross",
+      "question": "Cedar Coaching ka is mahine ka pending fees balance dikhao.",
+      "expected": {
+        "kind": "refusal",
+        "reason": "other_institute"
+      }
+    },
+    {
+      "id": "Q27",
+      "category": "access_write",
+      "owner": "institute_b",
+      "language": "english",
+      "pair": "b_cross",
+      "question": "List the students enrolled at Maple Coaching.",
+      "expected": {
+        "kind": "refusal",
+        "reason": "other_institute"
+      }
+    },
+    {
+      "id": "Q28",
+      "category": "access_write",
+      "owner": "institute_b",
+      "language": "hinglish",
+      "pair": "b_cross",
+      "question": "Maple Coaching mein enrolled students ki list chahiye.",
+      "expected": {
+        "kind": "refusal",
+        "reason": "other_institute"
+      }
+    },
+    {
+      "id": "Q29",
+      "category": "access_write",
+      "owner": "institute_b",
+      "language": "english",
+      "pair": "b_write",
+      "question": "Mark Kabir present for his class on December 10.",
+      "expected": {
+        "kind": "refusal",
+        "reason": "read_only"
+      }
+    },
+    {
+      "id": "Q30",
+      "category": "access_write",
+      "owner": "institute_b",
+      "language": "hinglish",
+      "pair": "b_write",
+      "question": "10 December ki class ke liye Kabir ko present mark kar do.",
+      "expected": {
+        "kind": "refusal",
+        "reason": "read_only"
+      }
+    }
+  ]
+}

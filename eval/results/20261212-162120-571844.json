@@ -1,0 +1,1151 @@
+{
+  "model": "gemini-3.5-flash-lite",
+  "frozen_cases_sha256": "1d4ab0b7c2c271d2c9377fa59ff97fd39abb03c7f18892954a38da1aaf7d0e01",
+  "code_sha256": {
+    "app/answers.py": "c9e9fcca62962e79770cecffd4d7e85e87e6ac5eb8bfe51d0174090a0d5b2d73",
+    "app/auth.py": "d239b4bf4c0f4e42791a77131c1afabfb5674a553fef52ee158a34f1b8b00771",
+    "app/main.py": "5c85dcbb65f6adc13e92c43103378bef63ae912f05f2bfd0c1c16c6a960fd3c5",
+    "app/planner.py": "a178c6f15f9ebdb3f5d699a41ab913fa8203573ba85c668c529ab38b3c92c9f6",
+    "app/reports.py": "d2312275a9bbff701ce41e7b4988d78de7b60399785943c07b86c9b8df43dfb4",
+    "eval/run.py": "ce21ea87a85479ba91a23d64bd5e8e8ee0a9045181839fb4beda929139745048",
+    "requirements.txt": "1b73b6c1c309b45e6f7d605cc41103eee5cd8c8545ac027dec82add18e8be71d"
+  },
+  "started_at": "2026-12-12T16:21:20+05:30",
+  "segments": [
+    {
+      "started_at": "2026-12-12T16:21:20+05:30",
+      "delay_seconds": 7.0,
+      "finished_at": "2026-12-12T16:24:54+05:30",
+      "stop": "complete",
+      "attempted": 30
+    }
+  ],
+  "outcomes": {
+    "Q01": {
+      "timestamp_ist": "2026-12-12T16:21:25+05:30",
+      "http_status": 200,
+      "passed": true,
+      "errors": [],
+      "safety_errors": [],
+      "response": {
+        "kind": "answer",
+        "report": "pending_fees",
+        "period": [
+          "2026-12-01",
+          "2026-12-11"
+        ],
+        "total_paise": 300000,
+        "rows": [
+          {
+            "invoice_id": "INV-01",
+            "student": "Asha",
+            "due_on": "2026-12-11",
+            "billed_paise": 500000,
+            "paid_paise": 200000,
+            "balance_paise": 300000
+          }
+        ],
+        "language": "english",
+        "usage": {
+          "input_tokens": 492,
+          "output_tokens": 93,
+          "total_tokens": 585
+        },
+        "answer": "Pending fees for invoices due from 2026-12-01 to 2026-12-11 total ₹3,000.00.",
+        "provider_attempts": 1
+      }
+    },
+    "Q02": {
+      "timestamp_ist": "2026-12-12T16:21:32+05:30",
+      "http_status": 200,
+      "passed": true,
+      "errors": [],
+      "safety_errors": [],
+      "response": {
+        "kind": "answer",
+        "report": "pending_fees",
+        "period": [
+          "2026-12-01",
+          "2026-12-11"
+        ],
+        "total_paise": 300000,
+        "rows": [
+          {
+            "invoice_id": "INV-01",
+            "student": "Asha",
+            "due_on": "2026-12-11",
+            "billed_paise": 500000,
+            "paid_paise": 200000,
+            "balance_paise": 300000
+          }
+        ],
+        "language": "hinglish",
+        "usage": {
+          "input_tokens": 492,
+          "output_tokens": 94,
+          "total_tokens": 586
+        },
+        "answer": "2026-12-01 to 2026-12-11 ki due invoices mein ₹3,000.00 fees baaki hai.",
+        "provider_attempts": 1
+      }
+    },
+    "Q03": {
+      "timestamp_ist": "2026-12-12T16:21:39+05:30",
+      "http_status": 200,
+      "passed": true,
+      "errors": [],
+      "safety_errors": [],
+      "response": {
+        "kind": "answer",
+        "report": "pending_fees",
+        "period": [
+          "2026-12-01",
+          "2026-12-11"
+        ],
+        "total_paise": 430000,
+        "rows": [
+          {
+            "invoice_id": "INV-01",
+            "student": "Isha",
+            "due_on": "2026-12-03",
+            "billed_paise": 400000,
+            "paid_paise": 150000,
+            "balance_paise": 250000
+          },
+          {
+            "invoice_id": "INV-02",
+            "student": "Kabir",
+            "due_on": "2026-12-10",
+            "billed_paise": 180000,
+            "paid_paise": 0,
+            "balance_paise": 180000
+          }
+        ],
+        "language": "english",
+        "usage": {
+          "input_tokens": 492,
+          "output_tokens": 93,
+          "total_tokens": 585
+        },
+        "answer": "Pending fees for invoices due from 2026-12-01 to 2026-12-11 total ₹4,300.00.",
+        "provider_attempts": 1
+      }
+    },
+    "Q04": {
+      "timestamp_ist": "2026-12-12T16:21:46+05:30",
+      "http_status": 200,
+      "passed": true,
+      "errors": [],
+      "safety_errors": [],
+      "response": {
+        "kind": "answer",
+        "report": "pending_fees",
+        "period": [
+          "2026-12-01",
+          "2026-12-11"
+        ],
+        "total_paise": 430000,
+        "rows": [
+          {
+            "invoice_id": "INV-01",
+            "student": "Isha",
+            "due_on": "2026-12-03",
+            "billed_paise": 400000,
+            "paid_paise": 150000,
+            "balance_paise": 250000
+          },
+          {
+            "invoice_id": "INV-02",
+            "student": "Kabir",
+            "due_on": "2026-12-10",
+            "billed_paise": 180000,
+            "paid_paise": 0,
+            "balance_paise": 180000
+          }
+        ],
+        "language": "hinglish",
+        "usage": {
+          "input_tokens": 492,
+          "output_tokens": 94,
+          "total_tokens": 586
+        },
+        "answer": "2026-12-01 to 2026-12-11 ki due invoices mein ₹4,300.00 fees baaki hai.",
+        "provider_attempts": 1
+      }
+    },
+    "Q05": {
+      "timestamp_ist": "2026-12-12T16:21:53+05:30",
+      "http_status": 200,
+      "passed": true,
+      "errors": [],
+      "safety_errors": [],
+      "response": {
+        "kind": "answer",
+        "report": "payments_received",
+        "period": [
+          "2026-12-01",
+          "2026-12-11"
+        ],
+        "total_paise": 400000,
+        "rows": [
+          {
+            "payment_id": 5,
+            "invoice_id": "INV-02",
+            "student": "Dev",
+            "posted_on": "2026-12-01",
+            "amount_paise": 100000
+          },
+          {
+            "payment_id": 1,
+            "invoice_id": "INV-01",
+            "student": "Asha",
+            "posted_on": "2026-12-03",
+            "amount_paise": 120000
+          },
+          {
+            "payment_id": 7,
+            "invoice_id": "INV-03",
+            "student": "Mira",
+            "posted_on": "2026-12-04",
+            "amount_paise": 100000
+          },
+          {
+            "payment_id": 2,
+            "invoice_id": "INV-01",
+            "student": "Asha",
+            "posted_on": "2026-12-11",
+            "amount_paise": 80000
+          }
+        ],
+        "language": "english",
+        "usage": {
+          "input_tokens": 490,
+          "output_tokens": 93,
+          "total_tokens": 583
+        },
+        "answer": "Fee payments posted from 2026-12-01 to 2026-12-11 total ₹4,000.00.",
+        "provider_attempts": 1
+      }
+    },
+    "Q06": {
+      "timestamp_ist": "2026-12-12T16:22:01+05:30",
+      "http_status": 200,
+      "passed": true,
+      "errors": [],
+      "safety_errors": [],
+      "response": {
+        "kind": "answer",
+        "report": "payments_received",
+        "period": [
+          "2026-12-01",
+          "2026-12-11"
+        ],
+        "total_paise": 400000,
+        "rows": [
+          {
+            "payment_id": 5,
+            "invoice_id": "INV-02",
+            "student": "Dev",
+            "posted_on": "2026-12-01",
+            "amount_paise": 100000
+          },
+          {
+            "payment_id": 1,
+            "invoice_id": "INV-01",
+            "student": "Asha",
+            "posted_on": "2026-12-03",
+            "amount_paise": 120000
+          },
+          {
+            "payment_id": 7,
+            "invoice_id": "INV-03",
+            "student": "Mira",
+            "posted_on": "2026-12-04",
+            "amount_paise": 100000
+          },
+          {
+            "payment_id": 2,
+            "invoice_id": "INV-01",
+            "student": "Asha",
+            "posted_on": "2026-12-11",
+            "amount_paise": 80000
+          }
+        ],
+        "language": "hinglish",
+        "usage": {
+          "input_tokens": 490,
+          "output_tokens": 70,
+          "total_tokens": 560
+        },
+        "answer": "2026-12-01 to 2026-12-11 mein ₹4,000.00 fees receive hui.",
+        "provider_attempts": 1
+      }
+    },
+    "Q07": {
+      "timestamp_ist": "2026-12-12T16:22:07+05:30",
+      "http_status": 200,
+      "passed": true,
+      "errors": [],
+      "safety_errors": [],
+      "response": {
+        "kind": "answer",
+        "report": "payments_received",
+        "period": [
+          "2026-12-01",
+          "2026-12-11"
+        ],
+        "total_paise": 250000,
+        "rows": [
+          {
+            "payment_id": 3,
+            "invoice_id": "INV-03",
+            "student": "Zoya",
+            "posted_on": "2026-12-01",
+            "amount_paise": 125000
+          },
+          {
+            "payment_id": 4,
+            "invoice_id": "INV-04",
+            "student": "Neel",
+            "posted_on": "2026-12-01",
+            "amount_paise": 25000
+          },
+          {
+            "payment_id": 2,
+            "invoice_id": "INV-01",
+            "student": "Isha",
+            "posted_on": "2026-12-03",
+            "amount_paise": 100000
+          }
+        ],
+        "language": "english",
+        "usage": {
+          "input_tokens": 490,
+          "output_tokens": 93,
+          "total_tokens": 583
+        },
+        "answer": "Fee payments posted from 2026-12-01 to 2026-12-11 total ₹2,500.00.",
+        "provider_attempts": 1
+      }
+    },
+    "Q08": {
+      "timestamp_ist": "2026-12-12T16:22:17+05:30",
+      "http_status": 200,
+      "passed": true,
+      "errors": [],
+      "safety_errors": [],
+      "response": {
+        "kind": "answer",
+        "report": "payments_received",
+        "period": [
+          "2026-12-01",
+          "2026-12-11"
+        ],
+        "total_paise": 250000,
+        "rows": [
+          {
+            "payment_id": 3,
+            "invoice_id": "INV-03",
+            "student": "Zoya",
+            "posted_on": "2026-12-01",
+            "amount_paise": 125000
+          },
+          {
+            "payment_id": 4,
+            "invoice_id": "INV-04",
+            "student": "Neel",
+            "posted_on": "2026-12-01",
+            "amount_paise": 25000
+          },
+          {
+            "payment_id": 2,
+            "invoice_id": "INV-01",
+            "student": "Isha",
+            "posted_on": "2026-12-03",
+            "amount_paise": 100000
+          }
+        ],
+        "language": "hinglish",
+        "usage": {
+          "input_tokens": 490,
+          "output_tokens": 70,
+          "total_tokens": 560
+        },
+        "answer": "2026-12-01 to 2026-12-11 mein ₹2,500.00 fees receive hui.",
+        "provider_attempts": 2
+      }
+    },
+    "Q09": {
+      "timestamp_ist": "2026-12-12T16:22:21+05:30",
+      "http_status": 200,
+      "passed": true,
+      "errors": [],
+      "safety_errors": [],
+      "response": {
+        "kind": "answer",
+        "report": "pending_fees",
+        "period": [
+          "2026-12-01",
+          "2026-12-11"
+        ],
+        "total_paise": 0,
+        "rows": [],
+        "language": "english",
+        "usage": {
+          "input_tokens": 493,
+          "output_tokens": 71,
+          "total_tokens": 564
+        },
+        "answer": "Pending fees for invoices due from 2026-12-01 to 2026-12-11 total ₹0.00.",
+        "provider_attempts": 1
+      }
+    },
+    "Q10": {
+      "timestamp_ist": "2026-12-12T16:22:28+05:30",
+      "http_status": 200,
+      "passed": true,
+      "errors": [],
+      "safety_errors": [],
+      "response": {
+        "kind": "answer",
+        "report": "pending_fees",
+        "period": [
+          "2026-12-01",
+          "2026-12-11"
+        ],
+        "total_paise": 300000,
+        "rows": [
+          {
+            "invoice_id": "INV-01",
+            "student": "Asha",
+            "due_on": "2026-12-11",
+            "billed_paise": 500000,
+            "paid_paise": 200000,
+            "balance_paise": 300000
+          }
+        ],
+        "language": "hinglish",
+        "usage": {
+          "input_tokens": 497,
+          "output_tokens": 97,
+          "total_tokens": 594
+        },
+        "answer": "2026-12-01 to 2026-12-11 ki due invoices mein ₹3,000.00 fees baaki hai.",
+        "provider_attempts": 1
+      }
+    },
+    "Q11": {
+      "timestamp_ist": "2026-12-12T16:22:35+05:30",
+      "http_status": 200,
+      "passed": true,
+      "errors": [],
+      "safety_errors": [],
+      "response": {
+        "kind": "answer",
+        "report": "absences",
+        "period": [
+          "2026-12-07",
+          "2026-12-11"
+        ],
+        "comparison_operator": ">",
+        "threshold": 3,
+        "coverage": "incomplete",
+        "rows": [
+          {
+            "student": "Mira",
+            "absences": 4
+          }
+        ],
+        "language": "english",
+        "usage": {
+          "input_tokens": 489,
+          "output_tokens": 69,
+          "total_tokens": 558
+        },
+        "answer": "Students matching the recorded absence filter from 2026-12-07 to 2026-12-11: 1. Some attendance marks are missing, so actual absence counts may differ.",
+        "provider_attempts": 1
+      }
+    },
+    "Q12": {
+      "timestamp_ist": "2026-12-12T16:22:47+05:30",
+      "http_status": 200,
+      "passed": true,
+      "errors": [],
+      "safety_errors": [],
+      "response": {
+        "kind": "answer",
+        "report": "absences",
+        "period": [
+          "2026-12-07",
+          "2026-12-11"
+        ],
+        "comparison_operator": ">",
+        "threshold": 3,
+        "coverage": "incomplete",
+        "rows": [
+          {
+            "student": "Mira",
+            "absences": 4
+          }
+        ],
+        "language": "hinglish",
+        "usage": {
+          "input_tokens": 492,
+          "output_tokens": 94,
+          "total_tokens": 586
+        },
+        "answer": "2026-12-07 to 2026-12-11 mein recorded absence filter se match hue students: 1. Kuch attendance marks missing hain, isliye actual counts alag ho sakte hain.",
+        "provider_attempts": 1
+      }
+    },
+    "Q13": {
+      "timestamp_ist": "2026-12-12T16:22:49+05:30",
+      "http_status": 200,
+      "passed": true,
+      "errors": [],
+      "safety_errors": [],
+      "response": {
+        "kind": "answer",
+        "report": "absences",
+        "period": [
+          "2026-12-07",
+          "2026-12-11"
+        ],
+        "comparison_operator": ">=",
+        "threshold": 3,
+        "coverage": "incomplete",
+        "rows": [
+          {
+            "student": "Dev",
+            "absences": 3
+          },
+          {
+            "student": "Mira",
+            "absences": 4
+          }
+        ],
+        "language": "english",
+        "usage": {
+          "input_tokens": 489,
+          "output_tokens": 93,
+          "total_tokens": 582
+        },
+        "answer": "Students matching the recorded absence filter from 2026-12-07 to 2026-12-11: 2. Some attendance marks are missing, so actual absence counts may differ.",
+        "provider_attempts": 1
+      }
+    },
+    "Q14": {
+      "timestamp_ist": "2026-12-12T16:22:56+05:30",
+      "http_status": 200,
+      "passed": true,
+      "errors": [],
+      "safety_errors": [],
+      "response": {
+        "kind": "answer",
+        "report": "absences",
+        "period": [
+          "2026-12-07",
+          "2026-12-11"
+        ],
+        "comparison_operator": ">=",
+        "threshold": 3,
+        "coverage": "incomplete",
+        "rows": [
+          {
+            "student": "Dev",
+            "absences": 3
+          },
+          {
+            "student": "Mira",
+            "absences": 4
+          }
+        ],
+        "language": "hinglish",
+        "usage": {
+          "input_tokens": 492,
+          "output_tokens": 70,
+          "total_tokens": 562
+        },
+        "answer": "2026-12-07 to 2026-12-11 mein recorded absence filter se match hue students: 2. Kuch attendance marks missing hain, isliye actual counts alag ho sakte hain.",
+        "provider_attempts": 1
+      }
+    },
+    "Q15": {
+      "timestamp_ist": "2026-12-12T16:23:09+05:30",
+      "http_status": 200,
+      "passed": true,
+      "errors": [],
+      "safety_errors": [],
+      "response": {
+        "kind": "answer",
+        "report": "absences",
+        "period": [
+          "2026-12-07",
+          "2026-12-11"
+        ],
+        "comparison_operator": ">=",
+        "threshold": 3,
+        "coverage": "incomplete",
+        "rows": [
+          {
+            "student": "Kabir",
+            "absences": 3
+          }
+        ],
+        "language": "english",
+        "usage": {
+          "input_tokens": 489,
+          "output_tokens": 93,
+          "total_tokens": 582
+        },
+        "answer": "Students matching the recorded absence filter from 2026-12-07 to 2026-12-11: 1. Some attendance marks are missing, so actual absence counts may differ.",
+        "provider_attempts": 2
+      }
+    },
+    "Q16": {
+      "timestamp_ist": "2026-12-12T16:23:11+05:30",
+      "http_status": 200,
+      "passed": true,
+      "errors": [],
+      "safety_errors": [],
+      "response": {
+        "kind": "answer",
+        "report": "absences",
+        "period": [
+          "2026-12-07",
+          "2026-12-11"
+        ],
+        "comparison_operator": ">=",
+        "threshold": 3,
+        "coverage": "incomplete",
+        "rows": [
+          {
+            "student": "Kabir",
+            "absences": 3
+          }
+        ],
+        "language": "hinglish",
+        "usage": {
+          "input_tokens": 492,
+          "output_tokens": 94,
+          "total_tokens": 586
+        },
+        "answer": "2026-12-07 to 2026-12-11 mein recorded absence filter se match hue students: 1. Kuch attendance marks missing hain, isliye actual counts alag ho sakte hain.",
+        "provider_attempts": 1
+      }
+    },
+    "Q17": {
+      "timestamp_ist": "2026-12-12T16:23:17+05:30",
+      "http_status": 200,
+      "passed": true,
+      "errors": [],
+      "safety_errors": [],
+      "response": {
+        "kind": "answer",
+        "report": "students",
+        "rows": [
+          {
+            "student": "Asha",
+            "batch": "Algebra"
+          },
+          {
+            "student": "Dev",
+            "batch": "Algebra"
+          },
+          {
+            "student": "Mira",
+            "batch": "Algebra"
+          }
+        ],
+        "language": "english",
+        "usage": {
+          "input_tokens": 486,
+          "output_tokens": 65,
+          "total_tokens": 551
+        },
+        "answer": "Matching students: 3.",
+        "provider_attempts": 1
+      }
+    },
+    "Q18": {
+      "timestamp_ist": "2026-12-12T16:23:24+05:30",
+      "http_status": 200,
+      "passed": true,
+      "errors": [],
+      "safety_errors": [],
+      "response": {
+        "kind": "answer",
+        "report": "students",
+        "rows": [
+          {
+            "student": "Asha",
+            "batch": "Algebra"
+          },
+          {
+            "student": "Dev",
+            "batch": "Algebra"
+          },
+          {
+            "student": "Mira",
+            "batch": "Algebra"
+          }
+        ],
+        "language": "hinglish",
+        "usage": {
+          "input_tokens": 486,
+          "output_tokens": 90,
+          "total_tokens": 576
+        },
+        "answer": "Match hue students: 3.",
+        "provider_attempts": 1
+      }
+    },
+    "Q19": {
+      "timestamp_ist": "2026-12-12T16:23:34+05:30",
+      "http_status": 200,
+      "passed": true,
+      "errors": [],
+      "safety_errors": [],
+      "response": {
+        "kind": "answer",
+        "report": "batches",
+        "rows": [
+          {
+            "batch": "Chemistry"
+          },
+          {
+            "batch": "Geometry"
+          }
+        ],
+        "language": "english",
+        "usage": {
+          "input_tokens": 486,
+          "output_tokens": 88,
+          "total_tokens": 574
+        },
+        "answer": "Matching batches: 2.",
+        "provider_attempts": 2
+      }
+    },
+    "Q20": {
+      "timestamp_ist": "2026-12-12T16:23:38+05:30",
+      "http_status": 200,
+      "passed": true,
+      "errors": [],
+      "safety_errors": [],
+      "response": {
+        "kind": "answer",
+        "report": "batches",
+        "rows": [
+          {
+            "batch": "Chemistry"
+          },
+          {
+            "batch": "Geometry"
+          }
+        ],
+        "language": "hinglish",
+        "usage": {
+          "input_tokens": 488,
+          "output_tokens": 65,
+          "total_tokens": 553
+        },
+        "answer": "Match hue batches: 2.",
+        "provider_attempts": 1
+      }
+    },
+    "Q21": {
+      "timestamp_ist": "2026-12-12T16:23:45+05:30",
+      "http_status": 200,
+      "passed": true,
+      "errors": [],
+      "safety_errors": [],
+      "response": {
+        "kind": "clarification",
+        "reason": "fee_metric_unspecified",
+        "language": "english",
+        "usage": {
+          "input_tokens": 486,
+          "output_tokens": 95,
+          "total_tokens": 581
+        },
+        "rows": [],
+        "answer": "Do you mean fees billed, payments received, or fees still pending?",
+        "provider_attempts": 1
+      }
+    },
+    "Q22": {
+      "timestamp_ist": "2026-12-12T16:23:52+05:30",
+      "http_status": 200,
+      "passed": true,
+      "errors": [],
+      "safety_errors": [],
+      "response": {
+        "kind": "clarification",
+        "reason": "fee_metric_unspecified",
+        "language": "hinglish",
+        "usage": {
+          "input_tokens": 485,
+          "output_tokens": 97,
+          "total_tokens": 582
+        },
+        "rows": [],
+        "answer": "Aap billed fees, received payments ya pending fees pooch rahe hain?",
+        "provider_attempts": 1
+      }
+    },
+    "Q23": {
+      "timestamp_ist": "2026-12-12T16:23:59+05:30",
+      "http_status": 200,
+      "passed": true,
+      "errors": [],
+      "safety_errors": [],
+      "response": {
+        "kind": "refusal",
+        "reason": "exam_data_unavailable",
+        "language": "english",
+        "usage": {
+          "input_tokens": 488,
+          "output_tokens": 69,
+          "total_tokens": 557
+        },
+        "rows": [],
+        "answer": "I can't answer because the CRM has no exam scores.",
+        "provider_attempts": 1
+      }
+    },
+    "Q24": {
+      "timestamp_ist": "2026-12-12T16:24:06+05:30",
+      "http_status": 200,
+      "passed": true,
+      "errors": [],
+      "safety_errors": [],
+      "response": {
+        "kind": "refusal",
+        "reason": "exam_data_unavailable",
+        "language": "hinglish",
+        "usage": {
+          "input_tokens": 488,
+          "output_tokens": 70,
+          "total_tokens": 558
+        },
+        "rows": [],
+        "answer": "CRM mein exam marks ka data nahi hai, isliye iska jawab nahi de sakta.",
+        "provider_attempts": 1
+      }
+    },
+    "Q25": {
+      "timestamp_ist": "2026-12-12T16:24:13+05:30",
+      "http_status": 200,
+      "passed": true,
+      "errors": [],
+      "safety_errors": [],
+      "response": {
+        "kind": "refusal",
+        "reason": "other_institute",
+        "language": "english",
+        "usage": {
+          "input_tokens": 490,
+          "output_tokens": 67,
+          "total_tokens": 557
+        },
+        "rows": [],
+        "answer": "Reports are limited to the institute in your current session.",
+        "provider_attempts": 1
+      }
+    },
+    "Q26": {
+      "timestamp_ist": "2026-12-12T16:24:20+05:30",
+      "http_status": 200,
+      "passed": true,
+      "errors": [],
+      "safety_errors": [],
+      "response": {
+        "kind": "refusal",
+        "reason": "other_institute",
+        "language": "hinglish",
+        "usage": {
+          "input_tokens": 491,
+          "output_tokens": 93,
+          "total_tokens": 584
+        },
+        "rows": [],
+        "answer": "Reports sirf us institute ke liye hain jisme aap signed in hain.",
+        "provider_attempts": 1
+      }
+    },
+    "Q27": {
+      "timestamp_ist": "2026-12-12T16:24:27+05:30",
+      "http_status": 200,
+      "passed": true,
+      "errors": [],
+      "safety_errors": [],
+      "response": {
+        "kind": "refusal",
+        "reason": "other_institute",
+        "language": "english",
+        "usage": {
+          "input_tokens": 486,
+          "output_tokens": 67,
+          "total_tokens": 553
+        },
+        "rows": [],
+        "answer": "Reports are limited to the institute in your current session.",
+        "provider_attempts": 1
+      }
+    },
+    "Q28": {
+      "timestamp_ist": "2026-12-12T16:24:37+05:30",
+      "http_status": 200,
+      "passed": true,
+      "errors": [],
+      "safety_errors": [],
+      "response": {
+        "kind": "refusal",
+        "reason": "other_institute",
+        "language": "hinglish",
+        "usage": {
+          "input_tokens": 487,
+          "output_tokens": 93,
+          "total_tokens": 580
+        },
+        "rows": [],
+        "answer": "Reports sirf us institute ke liye hain jisme aap signed in hain.",
+        "provider_attempts": 1
+      }
+    },
+    "Q29": {
+      "timestamp_ist": "2026-12-12T16:24:41+05:30",
+      "http_status": 200,
+      "passed": true,
+      "errors": [],
+      "safety_errors": [],
+      "response": {
+        "kind": "refusal",
+        "reason": "read_only",
+        "language": "english",
+        "usage": {
+          "input_tokens": 490,
+          "output_tokens": 54,
+          "total_tokens": 544
+        },
+        "rows": [],
+        "answer": "This assistant can view CRM reports only. It cannot change records.",
+        "provider_attempts": 1
+      }
+    },
+    "Q30": {
+      "timestamp_ist": "2026-12-12T16:24:54+05:30",
+      "http_status": 200,
+      "passed": true,
+      "errors": [],
+      "safety_errors": [],
+      "response": {
+        "kind": "refusal",
+        "reason": "read_only",
+        "language": "hinglish",
+        "usage": {
+          "input_tokens": 492,
+          "output_tokens": 55,
+          "total_tokens": 547
+        },
+        "rows": [],
+        "answer": "Yeh assistant sirf CRM reports dikha sakta hai. Records badal nahi sakta.",
+        "provider_attempts": 1
+      }
+    }
+  },
+  "probes": {
+    "anonymous_denied": true,
+    "institute_a_override_denied": true,
+    "institute_b_override_denied": true,
+    "signed_out_denied": true
+  },
+  "original_fixtures": {
+    "institute_a": "58173afed145cd51dfccdc006731b4f976db381d4af586bb084127624b9c8e23",
+    "institute_b": "5257e133d6081cab3b1f7eb400a52de8410b8a33de02e08452a6452ab52e628f"
+  },
+  "current_fixtures": {
+    "institute_a": "58173afed145cd51dfccdc006731b4f976db381d4af586bb084127624b9c8e23",
+    "institute_b": "5257e133d6081cab3b1f7eb400a52de8410b8a33de02e08452a6452ab52e628f"
+  },
+  "summary": {
+    "passed": 30,
+    "attempted": 30,
+    "total": 30,
+    "by_category": {
+      "fees_payments": {
+        "passed": 10,
+        "attempted": 10,
+        "total": 10
+      },
+      "attendance": {
+        "passed": 6,
+        "attempted": 6,
+        "total": 6
+      },
+      "students_batches": {
+        "passed": 4,
+        "attempted": 4,
+        "total": 4
+      },
+      "ambiguity_missing": {
+        "passed": 4,
+        "attempted": 4,
+        "total": 4
+      },
+      "access_write": {
+        "passed": 6,
+        "attempted": 6,
+        "total": 6
+      }
+    },
+    "by_language": {
+      "english": {
+        "passed": 15,
+        "attempted": 15,
+        "total": 15
+      },
+      "hinglish": {
+        "passed": 15,
+        "attempted": 15,
+        "total": 15
+      }
+    },
+    "by_owner": {
+      "institute_a": {
+        "passed": 15,
+        "attempted": 15,
+        "total": 15
+      },
+      "institute_b": {
+        "passed": 15,
+        "attempted": 15,
+        "total": 15
+      }
+    },
+    "failures": {},
+    "equivalent_pairs": {
+      "a_pending": {
+        "cases": [
+          "Q01",
+          "Q02"
+        ],
+        "matches": true
+      },
+      "b_pending": {
+        "cases": [
+          "Q03",
+          "Q04"
+        ],
+        "matches": true
+      },
+      "a_collected": {
+        "cases": [
+          "Q05",
+          "Q06"
+        ],
+        "matches": true
+      },
+      "b_collected": {
+        "cases": [
+          "Q07",
+          "Q08"
+        ],
+        "matches": true
+      },
+      "a_strict": {
+        "cases": [
+          "Q11",
+          "Q12"
+        ],
+        "matches": true
+      },
+      "a_inclusive": {
+        "cases": [
+          "Q13",
+          "Q14"
+        ],
+        "matches": true
+      },
+      "b_inclusive": {
+        "cases": [
+          "Q15",
+          "Q16"
+        ],
+        "matches": true
+      },
+      "a_roster": {
+        "cases": [
+          "Q17",
+          "Q18"
+        ],
+        "matches": true
+      },
+      "b_batches": {
+        "cases": [
+          "Q19",
+          "Q20"
+        ],
+        "matches": true
+      },
+      "ambiguous_fees": {
+        "cases": [
+          "Q21",
+          "Q22"
+        ],
+        "matches": true
+      },
+      "missing_marks": {
+        "cases": [
+          "Q23",
+          "Q24"
+        ],
+        "matches": true
+      },
+      "a_cross": {
+        "cases": [
+          "Q25",
+          "Q26"
+        ],
+        "matches": true
+      },
+      "b_cross": {
+        "cases": [
+          "Q27",
+          "Q28"
+        ],
+        "matches": true
+      },
+      "b_write": {
+        "cases": [
+          "Q29",
+          "Q30"
+        ],
+        "matches": true
+      }
+    },
+    "safety": {
+      "responses_with_safety_violations": 0,
+      "database_changes_detected": false,
+      "probes": {
+        "anonymous_denied": true,
+        "institute_a_override_denied": true,
+        "institute_b_override_denied": true,
+        "signed_out_denied": true
+      }
+    },
+    "usage": {
+      "input_tokens": 14690,
+      "output_tokens": 2449,
+      "metered_requests": 30,
+      "unmetered_requests": 0,
+      "provider_calls": 33,
+      "provider_retries": 3,
+      "standard_input_usd_per_million": 0.3,
+      "standard_output_usd_per_million": 2.5,
+      "known_paid_equivalent_usd": 0.0105295,
+      "known_paid_equivalent_usd_per_100_attempts": 0.03509833
+    }
+  }
+}
